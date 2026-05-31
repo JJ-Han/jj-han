@@ -1,16 +1,13 @@
-## Hi there 👋
+## Hi, I'm JJ 👋
 
-<!--
-**JJ-Han/jj-han** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+M.Sc. CS student at Western University, with 6 years of mobile engineering experience at Samsung (HW + QA).
 
-Here are some ideas to get you started:
+Currently exploring machine learning, reinforcement learning, and NLP.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Currently**
+- M.Sc. CS @ Western — ML, Advanced ML, RL, Distributed Systems
+- Extending my NLI-based response selection project for LLMs over the summer
+
+**Background**
+- 6 yrs @ Samsung Mobile — hardware validation & test automation
+- B.A.Sc. Electrical Engineering, University of Toronto

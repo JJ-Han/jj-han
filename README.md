@@ -6,7 +6,6 @@ Currently exploring machine learning, reinforcement learning, and NLP.
 
 **Currently**
 - M.Sc. CS @ Western — ML, Advanced ML, RL, Distributed Systems
-- Extending my NLI-based response selection project for LLMs over the summer
 
 **Background**
 - 6 yrs @ Samsung Mobile — hardware validation & test automation
